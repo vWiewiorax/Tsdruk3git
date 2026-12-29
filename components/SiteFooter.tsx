@@ -11,11 +11,11 @@ export default function SiteFooter() {
           {COMPANY_NAME}
         </Link>
         <div className="text-sm text-center md:text-left">
-          <p>
-            © {new Date().getFullYear()} {COMPANY_NAME}. Wszelkie prawa zastrzeżone.
+          <p className="text-gray-300 font-semibold">
+            TSdruk Tomasz Strzępka
           </p>
-          <p className="mt-1">
-            TSdruk Tomasz Strzępka · NIP: 81 510 38 542
+          <p className="mt-0.5">
+            NIP: 81 510 38 542
           </p>
         </div>
         <div className="flex flex-wrap justify-center gap-5 text-sm">

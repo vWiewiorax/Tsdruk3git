@@ -16,13 +16,16 @@ export interface BlogPostMeta {
 
 export interface BlogPost extends BlogPostMeta {
   html: string
+  modified: string
 }
 
 function readPost(file: string): BlogPost {
   const slug = file.replace(/\.md$/, '')
-  const raw = fs.readFileSync(path.join(BLOG_DIR, file), 'utf8')
+  const filePath = path.join(BLOG_DIR, file)
+  const raw = fs.readFileSync(filePath, 'utf8')
   const { data, content } = matter(raw)
   const words = content.trim().split(/\s+/).length
+  const modified = fs.statSync(filePath).mtime.toISOString().slice(0, 10)
   return {
     slug,
     title: data.title,
@@ -31,6 +34,7 @@ function readPost(file: string): BlogPost {
     tags: data.tags ?? [],
     readingMinutes: Math.max(1, Math.ceil(words / 200)),
     html: marked.parse(content, { async: false }),
+    modified,
   }
 }
 

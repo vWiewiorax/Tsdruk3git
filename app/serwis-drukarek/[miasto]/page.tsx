@@ -126,6 +126,15 @@ export default async function CityPage({ params }: Params) {
         acceptedAnswer: { '@type': 'Answer', text: f.a },
       })),
     },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Strona główna', item: SITE_URL },
+        { '@type': 'ListItem', position: 2, name: 'Serwis', item: `${SITE_URL}/serwis` },
+        { '@type': 'ListItem', position: 3, name: city.name, item: `${SITE_URL}/serwis-drukarek/${city.slug}` },
+      ],
+    },
   ]
 
   return (

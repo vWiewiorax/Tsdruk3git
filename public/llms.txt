@@ -1,0 +1,64 @@
+# TSdruk — Serwis Drukarek
+
+TSdruk to jednoosobowy serwis i naprawa drukarek na Podkarpaciu, prowadzony przez Tomasza Strzępkę. Serwis mieści się w Krzemienicy koło Łańcuta i obsługuje klientów indywidualnych, małe firmy oraz większe przedsiębiorstwa z całego województwa podkarpackiego.
+
+## Dane firmy
+
+- **Nazwa:** TSdruk (Tomasz Strzępka)
+- **NIP:** 8151038542
+- **Adres:** Krzemienica 614, 37-127 Krzemienica
+- **Telefon:** +48 796 584 933
+- **E-mail:** tomasz.strzepka@gmail.com
+- **Godziny pracy:** poniedziałek–piątek 8:00–16:00, sobota 10:00–14:00
+- **Strona:** https://www.tsdruk.pl
+
+## Usługi
+
+- Naprawa drukarek atramentowych (Epson EcoTank, Canon PIXMA, HP Smart Tank i inne)
+- Naprawa drukarek laserowych (HP LaserJet, Brother, Kyocera, Samsung i inne)
+- Naprawa kserokopiarek i urządzeń wielofunkcyjnych
+- Czyszczenie głowic drukujących
+- Wymiana bębna, wałka podającego, kaset z tonerem i elementów eksploatacyjnych
+- Naprawa podajników papieru i problemów z zacięciami
+- Konfiguracja sieciowa, instalacja sterowników, podłączenie do Wi-Fi
+- Serwis pogwarancyjny z własną gwarancją na naprawę
+- Dojazd do klienta po wcześniejszym uzgodnieniu (odbiór i dostawa urządzenia)
+
+## Marki obsługiwane
+
+HP, Canon, Epson, Brother, Samsung, Kyocera, Ricoh, Lexmark, OKI, Sharp, Konica Minolta, Xerox.
+
+## Obszar działania
+
+Serwis mieści się w Krzemienicy koło Łańcuta. Obsługiwane są m.in. Rzeszów, Łańcut, Przeworsk, Jarosław, Przemyśl, Leżajsk, Lubaczów, Nowa Dęba, Mielec, Tarnobrzeg, Dębica, Ropczyce, Kolbuszowa, Brzostek i całe Podkarpacie.
+
+## Ważne informacje
+
+- Diagnostyka i wycena są bezpłatne.
+- Naprawa jest realizowana dopiero po akceptacji wyceny przez klienta.
+- Serwis wykonuje wyłącznie naprawy pogwarancyjne.
+- Na każdą wykonaną naprawę udzielana jest własna gwarancja.
+- Większość usterek jest usuwana w ciągu 24 godzin.
+
+## Najważniejsze adresy URL
+
+- Strona główna: https://www.tsdruk.pl
+- Serwis drukarek: https://www.tsdruk.pl/serwis
+- Blog z poradami: https://www.tsdruk.pl/blog
+- Podstrony lokalne (przykłady):
+  - https://www.tsdruk.pl/serwis-drukarek/rzeszow
+  - https://www.tsdruk.pl/serwis-drukarek/lancut
+  - https://www.tsdruk.pl/serwis-drukarek/przeworsk
+  - https://www.tsdruk.pl/serwis-drukarek/jaroslaw
+  - https://www.tsdruk.pl/serwis-drukarek/przemysl
+  - https://www.tsdruk.pl/serwis-drukarek/lezajsk
+  - https://www.tsdruk.pl/serwis-drukarek/lubaczow
+  - https://www.tsdruk.pl/serwis-drukarek/nowa-deba
+  - https://www.tsdruk.pl/serwis-drukarek/mielec
+  - https://www.tsdruk.pl/serwis-drukarek/tarnobrzeg
+  - https://www.tsdruk.pl/serwis-drukarek/debica
+  - https://www.tsdruk.pl/serwis-drukarek/ropczyce
+  - https://www.tsdruk.pl/serwis-drukarek/kolbuszowa
+  - https://www.tsdruk.pl/serwis-drukarek/brzostek
+- Polityka prywatności: https://www.tsdruk.pl/privacy
+- Mapa witryny: https://www.tsdruk.pl/sitemap.xml

@@ -3,7 +3,7 @@ import { Geist, Oswald } from 'next/font/google'
 
 import './globals.css'
 import CookieConsent from '@/lib/cookies'
-import { SERVICE_AREA_CITIES } from '@/lib/site'
+import { SERVICE_AREA_CITIES, SITE_URL } from '@/lib/site'
 
 const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] })
 const oswald = Oswald({
@@ -290,52 +290,92 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               '@context': 'https://schema.org',
-              '@type': 'LocalBusiness',
-              name: 'TSdruk',
-              description:
-                'Profesjonalny serwis i naprawa drukarek atramentowych, laserowych i wielofunkcyjnych. Diagnostyka, czyszczenie głowic, wymiana bębna i tonera, naprawa podajników papieru.',
-              url: 'https://www.tsdruk.pl',
-              telephone: '+48 796 584 933',
-              address: {
-                '@type': 'PostalAddress',
-                streetAddress: 'Krzemienica 614',
-                addressLocality: 'Krzemienica',
-                postalCode: '37-127',
-                addressRegion: 'podkarpackie',
-                addressCountry: 'PL',
-              },
-              areaServed: [
-                'Podkarpacie',
-                ...SERVICE_AREA_CITIES,
-              ],
-              openingHoursSpecification: [
+              '@graph': [
                 {
-                  '@type': 'OpeningHoursSpecification',
-                  dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-                  opens: '08:00',
-                  closes: '16:00',
+                  '@type': 'Organization',
+                  '@id': `${SITE_URL}/#organization`,
+                  name: 'TSdruk',
+                  url: SITE_URL,
+                  logo: `${SITE_URL}/icon.png`,
+                  telephone: '+48 796 584 933',
+                  email: 'tomasz.strzepka@gmail.com',
+                  address: {
+                    '@type': 'PostalAddress',
+                    streetAddress: 'Krzemienica 614',
+                    addressLocality: 'Krzemienica',
+                    postalCode: '37-127',
+                    addressRegion: 'podkarpackie',
+                    addressCountry: 'PL',
+                  },
                 },
                 {
-                  '@type': 'OpeningHoursSpecification',
-                  dayOfWeek: 'Saturday',
-                  opens: '10:00',
-                  closes: '14:00',
+                  '@type': 'WebSite',
+                  '@id': `${SITE_URL}/#website`,
+                  url: SITE_URL,
+                  name: 'TSdruk — Serwis Drukarek',
+                  description:
+                    'Profesjonalny serwis i naprawa drukarek atramentowych, laserowych i wielofunkcyjnych na Podkarpaciu.',
+                  inLanguage: 'pl-PL',
+                  publisher: { '@id': `${SITE_URL}/#organization` },
+                },
+                {
+                  '@type': 'LocalBusiness',
+                  '@id': `${SITE_URL}/#localbusiness`,
+                  name: 'TSdruk',
+                  description:
+                    'Profesjonalny serwis i naprawa drukarek atramentowych, laserowych i wielofunkcyjnych. Diagnostyka, czyszczenie głowic, wymiana bębna i tonera, naprawa podajników papieru.',
+                  url: SITE_URL,
+                  telephone: '+48 796 584 933',
+                  email: 'tomasz.strzepka@gmail.com',
+                  image: `${SITE_URL}/og-image.jpg`,
+                  priceRange: '$$',
+                  address: {
+                    '@type': 'PostalAddress',
+                    streetAddress: 'Krzemienica 614',
+                    addressLocality: 'Krzemienica',
+                    postalCode: '37-127',
+                    addressRegion: 'podkarpackie',
+                    addressCountry: 'PL',
+                  },
+                  geo: {
+                    '@type': 'GeoCoordinates',
+                    latitude: 50.2139,
+                    longitude: 22.4071,
+                  },
+                  hasMap: 'https://www.google.com/maps/search/?api=1&query=Krzemienica+614%2C+37-127+Krzemienica',
+                  areaServed: [
+                    { '@type': 'AdministrativeArea', name: 'Podkarpacie' },
+                    ...SERVICE_AREA_CITIES.map((name) => ({ '@type': 'City', name })),
+                  ],
+                  openingHoursSpecification: [
+                    {
+                      '@type': 'OpeningHoursSpecification',
+                      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+                      opens: '08:00',
+                      closes: '16:00',
+                    },
+                    {
+                      '@type': 'OpeningHoursSpecification',
+                      dayOfWeek: 'Saturday',
+                      opens: '10:00',
+                      closes: '14:00',
+                    },
+                  ],
+                  hasOfferCatalog: {
+                    '@type': 'OfferCatalog',
+                    name: 'Usługi serwisowe',
+                    itemListElement: [
+                      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Naprawa drukarek atramentowych' } },
+                      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Naprawa drukarek laserowych' } },
+                      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Czyszczenie głowic drukujących' } },
+                      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Wymiana bębna i tonera' } },
+                      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Naprawa podajnika papieru' } },
+                      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Naprawa urządzeń wielofunkcyjnych' } },
+                      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Serwis ploterów' } },
+                    ],
+                  },
                 },
               ],
-              priceRange: '$$',
-              hasOfferCatalog: {
-                '@type': 'OfferCatalog',
-                name: 'Usługi serwisowe',
-                itemListElement: [
-                  { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Naprawa drukarek atramentowych' } },
-                  { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Naprawa drukarek laserowych' } },
-                  { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Czyszczenie głowic drukujących' } },
-                  { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Wymiana bębna i tonera' } },
-                  { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Naprawa podajnika papieru' } },
-                  { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Naprawa urządzeń wielofunkcyjnych' } },
-                  { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Serwis ploterów' } },
-                ],
-              },
             }),
           }}
         />

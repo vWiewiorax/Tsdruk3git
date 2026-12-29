@@ -45,7 +45,7 @@ export default async function BlogPostPage({ params }: PageProps<'/blog/[slug]'>
       headline: post.title,
       description: post.description,
       datePublished: post.date,
-      dateModified: post.date,
+      dateModified: post.modified,
       inLanguage: 'pl-PL',
       keywords: post.tags.join(', '),
       mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,

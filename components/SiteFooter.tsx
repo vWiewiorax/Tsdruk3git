@@ -12,10 +12,7 @@ export default function SiteFooter() {
         </Link>
         <div className="text-sm text-center md:text-left">
           <p className="text-gray-300 font-semibold">
-            TSdruk Tomasz Strzępka
-          </p>
-          <p className="mt-0.5">
-            NIP: 81 510 38 542
+            TSdruk Tomasz Strzępka NIP: 8151038542
           </p>
         </div>
         <div className="flex flex-wrap justify-center gap-5 text-sm">

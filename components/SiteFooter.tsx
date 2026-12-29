@@ -10,9 +10,14 @@ export default function SiteFooter() {
           <Printer className="w-7 h-7" />
           {COMPANY_NAME}
         </Link>
-        <p className="text-sm">
-          © {new Date().getFullYear()} {COMPANY_NAME}. Wszelkie prawa zastrzeżone.
-        </p>
+        <div className="text-sm text-center md:text-left">
+          <p>
+            © {new Date().getFullYear()} {COMPANY_NAME}. Wszelkie prawa zastrzeżone.
+          </p>
+          <p className="mt-1">
+            TSdruk Tomasz Strzępka · NIP: 81 510 38 542
+          </p>
+        </div>
         <div className="flex flex-wrap justify-center gap-5 text-sm">
           {FOOTER_LINKS.map((l) => (
             <Link key={l.href} href={l.href} className="hover:text-white transition-colors">

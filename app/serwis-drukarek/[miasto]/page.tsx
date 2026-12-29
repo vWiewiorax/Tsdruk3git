@@ -281,7 +281,7 @@ export default async function CityPage({ params }: Params) {
       <section className="py-20 bg-gray-50">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-extrabold text-gray-900 mb-4">Serwis w innych miastach</h2>
-          <p className="text-gray-600 mb-8">Dojezdżam także do klientów w innych miejscowościach Podkarpacia.</p>
+          <p className="text-gray-600 mb-8">Dojedżam także do klientów w innych miejscowościach Podkarpacia.</p>
           <ul className="flex flex-wrap justify-center gap-2 mb-12">
             {others.map((c) => (
               <li key={c.slug}>

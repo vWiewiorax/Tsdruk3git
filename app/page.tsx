@@ -4,7 +4,7 @@ import HomePage from '@/components/HomePage'
 export const metadata: Metadata = {
   title: 'TSdruk — Serwis Drukarek | Naprawa HP, Canon, Brother, Epson',
   description:
-    'Profesjonalny serwis drukarek na Podkarpaciu. Naprawa drukarek atramentowych i laserowych HP, Canon, Brother, Epson i innych. Bezpłatna diagnostyka, wycena przed naprawą, gwarancja. Krzemienica koło Łańcuta.',
+    'Profesjonalny serwis drukarek na Podkarpaciu. Naprawa drukarek atramentowych i laserowych HP, Canon, Brother, Epson i innych. Bezpłatna diagnostyka, wycena przed naprawą, gwarancja. Krzemienicy koło Łańcuta.',
   alternates: { canonical: '/' },
   openGraph: {
     title: 'TSdruk — Serwis Drukarek | Naprawa HP, Canon, Brother, Epson',

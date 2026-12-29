@@ -7,7 +7,7 @@ export const HOURS_SATURDAY = '10:00 - 14:00'
 
 export const SITE_URL = 'https://www.tsdruk.pl'
 
-export const SERVICE_BASE = 'Krzemienica koło Łańcuta'
+export const SERVICE_BASE = 'Krzemienicy koło Łańcuta'
 
 export const SERVICE_AREA_CITIES = [
   'Rzeszów',

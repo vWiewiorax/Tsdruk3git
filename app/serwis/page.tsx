@@ -19,7 +19,7 @@ import {
 export const metadata: Metadata = {
   title: 'Serwis drukarek i kserokopiarek Łańcut, Rzeszów, Podkarpacie',
   description:
-    'Pogwarancyjny serwis i naprawa drukarek atramentowych, laserowych, kserokopiarek i urządzeń wielofunkcyjnych. Krzemienica koło Łańcuta, Rzeszów, Przeworsk, Jarosław, Leżajsk i całe Podkarpacie. Bezpłatna diagnostyka.',
+    'Pogwarancyjny serwis i naprawa drukarek atramentowych, laserowych, kserokopiarek i urządzeń wielofunkcyjnych. Krzemienicy koło Łańcuta, Rzeszów, Przeworsk, Jarosław, Leżajsk i całe Podkarpacie. Bezpłatna diagnostyka.',
   alternates: { canonical: '/serwis' },
   openGraph: {
     title: 'Serwis drukarek i kserokopiarek | Łańcut, Rzeszów, Podkarpacie',
